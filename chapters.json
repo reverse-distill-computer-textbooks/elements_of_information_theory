@@ -1,0 +1,82 @@
+[
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction and Preview",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Entropy, Relative Entropy and Mutual Information",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · The Asymptotic Equipartition Property",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Entropy Rates of a Stochastic Process",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Data Compression",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Gambling and Data Compression",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Kolmogorov Complexity",
+    "part": "Foundations and source coding"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Channel Capacity",
+    "part": "Channels and continuous models"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Differential Entropy",
+    "part": "Channels and continuous models"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · The Gaussian Channel",
+    "part": "Channels and continuous models"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Maximum Entropy and Spectral Estimation",
+    "part": "Channels and continuous models"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Information Theory and Statistics",
+    "part": "Asymptotic methods and applications"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Rate Distortion Theory",
+    "part": "Asymptotic methods and applications"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Network Information Theory",
+    "part": "Asymptotic methods and applications"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Information Theory and the Stock Market",
+    "part": "Asymptotic methods and applications"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Inequalities in Information Theory",
+    "part": "Asymptotic methods and applications"
+  }
+]

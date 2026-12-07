@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 250" role="img" aria-labelledby="title desc">
+<title id="title">Binary Huffman tree for counts one, one, two, and four</title>
+<desc id="desc">D has code zero. C has code one zero. A and B have codes one one zero and one one one.</desc>
+<rect width="430" height="250" rx="12" fill="#f0f7ff"/>
+<g stroke="#274569" stroke-width="2" fill="none">
+<path d="M213 29 L108 84 M213 29 L290 84 M290 84 L223 139 M290 84 L356 139 M356 139 L294 194 M356 139 L399 194"/>
+</g>
+<g fill="#142840" font-family="sans-serif" font-size="14" text-anchor="middle">
+<text x="213" y="23">8</text><text x="108" y="102">D (4)</text><text x="290" y="102">4</text>
+<text x="218" y="157">C (2)</text><text x="356" y="157">2</text><text x="286" y="214">A (1)</text><text x="399" y="214">B (1)</text>
+<text x="154" y="52">0</text><text x="259" y="52">1</text><text x="245" y="112">0</text><text x="329" y="111">1</text>
+<text x="319" y="174">0</text><text x="388" y="166">1</text>
+</g>
+</svg>
